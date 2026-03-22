@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Animasi untuk Navbar (Turun dari atas) */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-down {
+  animation: fadeInDown 0.8s ease-out forwards;
+}
+
+/* Animasi untuk Teks Hero (Naik dari bawah) */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-up {
+  opacity: 0; /* Mulai dari transparan agar tidak bocor di awal */
+  animation: fadeInUp 0.8s ease-out forwards;
+}
